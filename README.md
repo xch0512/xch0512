@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Perry
 
-<!--
-**xch0512/xch0512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我是大二计算机学生，正在学习编程、算法和 Web 开发。
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 正在学习 Python / JavaScript / C++
+- 对 AI、科研项目和软件开发感兴趣
+- 这里会记录我的学习项目和代码作品
+
+## Skills
+
+- Python
+- C++
